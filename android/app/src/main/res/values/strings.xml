@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">LedgeEntry</string>
+    <string name="title_activity_main">LedgeEntry</string>
+    <string name="package_name">com.ledgeentry.ledgeentry</string>
+    <string name="custom_url_scheme">com.ledgeentry.ledgeentry</string>
+</resources>
